@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/banner.svg" width="100%" alt="Animated dot-matrix banner" />
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B%2C+I'm+Himavamsi+Kummari;Full+Stack+Engineer;Building+AI+agents+%26+MCP+tooling;Backend+%E2%80%A2+Security+%E2%80%A2+3D+Web" alt="Typing intro" />
 
 <p>
