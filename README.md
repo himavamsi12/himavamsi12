@@ -33,8 +33,8 @@ Renders any page across multiple device viewports side by side, with synced scro
 [Repo](https://github.com/himavamsi12/codex-dev)
 
 ### 🍱 CareOrder: Chronic Patient Meal Manager
-`React` `Node.js` `Express`
-Built for Swiggy's MCP Builders Club. Caregivers set a patient's condition (diabetes, kidney disease or hypertension). Every restaurant menu item is then labelled safe, caution or unsafe with a reason, and a condition-appropriate grocery restock cart is built for approval. Claude reasoning and live Swiggy MCP ordering are planned next.
+`Node.js` `Claude API` `MCP` `React`
+Built for Swiggy's MCP Builders Club. Claude rates every dish safe, caution or unsafe for a patient's condition (diabetes, kidney disease, hypertension) and stated restrictions, while keyword rules act as a safety floor it can't loosen. Orders go through Swiggy's Food MCP server only after the caregiver confirms.
 
 [Repo](https://github.com/himavamsi12/chronic-patient-meal-manager)
 
