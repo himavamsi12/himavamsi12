@@ -32,9 +32,9 @@ Renders any page across multiple device viewports side by side, with synced scro
 
 [Repo](https://github.com/himavamsi12/codex-dev)
 
-### 🍱 Chronic Patient Meal Manager
-`Python` `TypeScript` `MCP` `LLM Agents`
-Built for Swiggy's MCP Builders Club. A health-aware LLM agent that reasons over restaurant menus and dietary constraints, then places orders through Swiggy's MCP servers. A caregiver flow filters out meals that conflict with a patient's restrictions before any option is suggested.
+### 🍱 CareOrder: Chronic Patient Meal Manager
+`React` `Node.js` `Express`
+Built for Swiggy's MCP Builders Club. Caregivers set a patient's condition (diabetes, kidney disease or hypertension). Every restaurant menu item is then labelled safe, caution or unsafe with a reason, and a condition-appropriate grocery restock cart is built for approval. Claude reasoning and live Swiggy MCP ordering are planned next.
 
 [Repo](https://github.com/himavamsi12/chronic-patient-meal-manager)
 
