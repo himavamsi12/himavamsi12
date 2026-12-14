@@ -1,28 +1,65 @@
-[![MasterHead](https://1.bp.blogspot.com/-7A4WynwLsMw/XbBpCXG8fHI/AAAAAAAAMt4/uOa1bpLskYgrwGbllhSu2SDj_Mig8SXJQCLcBGAsYHQ/s1600/2000_600px.gif)](https://himavamsi12.io)
-<h1 align="center">Hi 👋, I'm Hima Vamsi</h1>
-<h3 align="center">A passionate frontend developer and android developer</h3>
-<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
+# Hi, I'm Himavamsi 👋
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=himavamsi12&label=Profile%20views&color=0e75b6&style=flat" alt="himavamsi12" /> </p>
+**Full Stack Engineer** building backend systems, AI agents and MCP tooling.
+Currently at **SixJuly Design Studio**, Hyderabad, owning client products from scoping to go-live.
 
-- 🔭 I’m currently working on **full stack development**
+- 🔐 Building **Agentra**, a local-first security layer for AI coding agents
+- 🧊 Shipped **Depthview**, a Chrome extension + MCP for inspecting 3D websites (launched on Product Hunt)
+- 🧩 **Codex Dev**, a Chrome extension used by **4,000+ developers**
+- 🏆 Team work earned an **Awwwards Honorable Mention** · Flipkart GRiD 5.0 semifinalist
 
-- 💬 Ask me about **full stack development**
+---
 
-- 📫 How to reach me **himavamsi.chinna@gmail.com**
+## 🚀 Featured Projects
 
-- ⚡ Fun fact **I am funny**
+### 🔐 Agentra
+`TypeScript` `Rust` `Tauri` `CLI` `MCP`
+Local-first security layer that monitors and restricts the file, network and shell access of AI coding agents (Claude Code, Cursor, Codex). It ships as a desktop app and a CLI.
+- MCP server scanner with 10+ checks that flags risky permissions and tool definitions before an agent can invoke them
+- Runtime policy guardrails
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/hima vamsi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="hima vamsi" height="30" width="40" /></a>
-</p>
+[Repo](https://github.com/himavamsi12/agentra)
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+### 🧊 Depthview
+`JavaScript` `Chrome Extensions API` `Three.js` `MCP`
+Chrome extension and three.js MCP that lets developers inspect and edit 3D websites from new angles, directly in the browser. Built solo and launched on Product Hunt in Nov 2026.
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=himavamsi12&show_icons=true&locale=en&layout=compact" alt="himavamsi12" /></p>
+[MCP server repo](https://github.com/himavamsi12/depthview-threejs-mcp)
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=himavamsi12&show_icons=true&locale=en" alt="himavamsi12" /></p>
+### 🧩 Codex Dev Extension
+`JavaScript` `Chrome Extensions API`
+Renders any page across multiple device viewports side by side, with synced scrolling and navigation. Reached **4,000+ users** through organic Chrome Web Store installs, with no paid marketing.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=himavamsi12&" alt="himavamsi12" /></p>
+[Repo](https://github.com/himavamsi12/codex-dev)
+
+### 🍱 Chronic Patient Meal Manager
+`Python` `TypeScript` `MCP` `LLM Agents`
+Built for Swiggy's MCP Builders Club. A health-aware LLM agent that reasons over restaurant menus and dietary constraints, then places orders through Swiggy's MCP servers. A caregiver flow filters out meals that conflict with a patient's restrictions before any option is suggested.
+
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages:** JavaScript · TypeScript · Python · Rust · SQL
+**Backend:** Node.js · Express · REST APIs · WebSockets · Webhooks
+**Databases:** PostgreSQL · Supabase · MongoDB · Redis
+**AI & Agents:** MCP · LLM agents · Tool calling · RAG · Claude API · OpenAI API
+**Frontend:** React · Next.js · Tailwind CSS · Three.js · React Three Fiber · GSAP
+**Cloud & Tools:** AWS · Docker · CI/CD · Tauri · Git
+**Testing:** Jest · Playwright · Postman
+
+---
+
+## 💼 What I've Shipped at Work
+
+- Order and inventory backend for a D2C store (Next.js, PostgreSQL via Supabase). It uses ledger-based stock with atomic updates to prevent overselling, webhook payment verification, and automated shipment booking that cut manual order handling by ~70%
+- LLM support chatbot that answers from retrieved store data and handles an estimated 30–40% of routine customer queries
+- Raised mobile Lighthouse score from 60 to 85+ and brought LCP from 4s to under 2.5s
+- Scroll-driven 3D interfaces at 60 FPS with Three.js, R3F and GSAP
+
+---
+
+## 📫 Reach Me
+
+[LinkedIn](https://linkedin.com/in/hima-vamsi) · [Email](mailto:himavamsi.kummari@gmail.com)
