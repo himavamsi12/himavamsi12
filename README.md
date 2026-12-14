@@ -36,6 +36,8 @@ Renders any page across multiple device viewports side by side, with synced scro
 `Python` `TypeScript` `MCP` `LLM Agents`
 Built for Swiggy's MCP Builders Club. A health-aware LLM agent that reasons over restaurant menus and dietary constraints, then places orders through Swiggy's MCP servers. A caregiver flow filters out meals that conflict with a patient's restrictions before any option is suggested.
 
+[Repo](https://github.com/himavamsi12/healthcare-analyzer)
+
 
 ---
 
