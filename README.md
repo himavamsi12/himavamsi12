@@ -13,12 +13,12 @@ Currently at **SixJuly Design Studio**, Hyderabad, owning client products from s
 ## 🚀 Featured Projects
 
 ### 🔐 Agentra
-`TypeScript` `Rust` `Tauri` `CLI` `MCP`
+`Rust` `Tauri` `TypeScript` `SQLite` `MCP`
 Local-first security layer that monitors and restricts the file, network and shell access of AI coding agents (Claude Code, Cursor, Codex). It ships as a desktop app and a CLI.
 - MCP server scanner with 10+ checks that flags risky permissions and tool definitions before an agent can invoke them
 - Runtime policy guardrails
 
-[Repo](https://github.com/himavamsi12/agentra)
+[Website repo](https://github.com/himavamsi12/agentra) · core app (Rust + Tauri) is private until launch
 
 ### 🧊 Depthview
 `JavaScript` `Chrome Extensions API` `Three.js` `MCP`
@@ -38,6 +38,12 @@ Built for Swiggy's MCP Builders Club. Claude rates every dish safe, caution or u
 
 [Repo](https://github.com/himavamsi12/chronic-patient-meal-manager)
 
+
+### ✨ Spark UI
+`React` `TypeScript` `GSAP` `Three.js` `MCP`
+Registry of 111 animated React components you copy into your project, each a single self-contained file. Install them with a CLI (`npx spark-ui-registry add …`) or let an AI agent pull them through Spark UI's own MCP server.
+
+[Live site](https://spark-ui-cyan.vercel.app) · [Repo](https://github.com/himavamsi12/spark-ui)
 
 ---
 
