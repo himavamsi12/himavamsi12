@@ -43,13 +43,13 @@ Built for Swiggy's MCP Builders Club. A health-aware LLM agent that reasons over
 
 ## 🛠️ Tech Stack
 
-**Languages:** JavaScript · TypeScript · Python · Rust · SQL
-**Backend:** Node.js · Express · REST APIs · WebSockets · Webhooks
-**Databases:** PostgreSQL · Supabase · MongoDB · Redis
-**AI & Agents:** MCP · LLM agents · Tool calling · RAG · Claude API · OpenAI API
-**Frontend:** React · Next.js · Tailwind CSS · Three.js · React Three Fiber · GSAP
-**Cloud & Tools:** AWS · Docker · CI/CD · Tauri · Git
-**Testing:** Jest · Playwright · Postman
+- **Languages:** JavaScript · TypeScript · Python · Rust · SQL
+- **Backend:** Node.js · Express · REST APIs · WebSockets · Webhooks
+- **Databases:** PostgreSQL · Supabase · MongoDB · Redis
+- **AI & Agents:** MCP · LLM agents · Tool calling · RAG · Claude API · OpenAI API
+- **Frontend:** React · Next.js · Tailwind CSS · Three.js · React Three Fiber · GSAP
+- **Cloud & Tools:** AWS · Docker · CI/CD · Tauri · Git
+- **Testing:** Jest · Playwright · Postman
 
 ---
 
